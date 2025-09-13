@@ -1,0 +1,14 @@
+//
+//  Endpoints.xcconfig
+//  CX-PLACE
+//
+//  Created by Federico Gambini on 15/05/25.
+//
+
+// Configuration settings file format documentation can be found at:
+// https://developer.apple.com/documentation/xcode/adding-a-build-configuration-file-to-your-project
+
+
+// Questo è un file di configurazione dove metto variabili di ambiente 
+API_PROTOCOL = http
+API_BASE_URL = localhost:8000
